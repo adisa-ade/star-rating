@@ -3,7 +3,7 @@ export function range(start, end, step = 1) {
   const output = [];
   
   // TODO  
-  // If only 1 argument is passed in the range function
+  // If only 1 argument is passed
   if (end === undefined) {
     end = start;
     start = 0;
