@@ -1,10 +1,8 @@
 
 export function range(start, end, step = 1) {
   const output = [];
-
-  // TODO
-  //  implement a range function
-
+  
+  // TODO  
   // If only 1 argument is passed in the range function
   if (end === undefined) {
     end = start;

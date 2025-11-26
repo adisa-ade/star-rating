@@ -9,7 +9,7 @@ function StarRating({ rating }) {
           key={crypto.randomUUID()}
           alt=""
           className="gold-star"
-          src="./star.svg"
+          src="/star.svg"
         />
       ))}
     </div>
